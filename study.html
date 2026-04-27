@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Page | Smart Study Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">
+      <div class="brand-icon">AI</div>
+      <div>
+        <h2>Smart Study Assistant</h2>
+        <span>AI Educational Support</span>
+      </div>
+    </div>
+
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a class="active" href="study.html">Study Page</a>
+    </nav>
+  </header>
+
+  <main class="study-container">
+    <section class="study-header">
+      <span class="tag">AI Study Demo</span>
+      <h1>Ask your study question</h1>
+      <p>
+        Type a question below. The assistant will provide a simple educational answer.
+      </p>
+    </section>
+
+    <section class="assistant-panel">
+      <div class="question-area">
+        <label>Your Question</label>
+        <textarea id="questionInput" placeholder="Example: What is photosynthesis?"></textarea>
+        <button onclick="answerQuestion()">Generate Answer</button>
+      </div>
+
+      <div class="answer-area">
+        <div class="answer-title">
+          <div class="answer-icon">AI</div>
+          <h3>Assistant Answer</h3>
+        </div>
+        <p id="answerText">
+          Your answer will appear here after you type a question.
+        </p>
+      </div>
+    </section>
+
+    <section class="sample-questions">
+      <h2>Sample Questions</h2>
+      <div class="sample-grid">
+        <button onclick="useSample('What is Artificial Intelligence?')">What is Artificial Intelligence?</button>
+        <button onclick="useSample('What is photosynthesis?')">What is photosynthesis?</button>
+        <button onclick="useSample('What is the internet?')">What is the internet?</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Smart Study Assistant | Demo Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
